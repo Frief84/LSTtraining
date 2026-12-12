@@ -1,27 +1,171 @@
-# LSTtraining – Lizenz
+# LSTtraining: Lizenz und Nutzungsbedingungen
 
-Copyright (C) 2026 Frieder Knabe
-
-**Hauptautor des Originalprojekts: Frieder Knabe**  
+**Version 1.0 | Stand: 12. Dezember 2026**  
+Copyright (C) 2026 Frieder Knabe  
+Hauptautor des Originalprojekts: Frieder Knabe  
 Originalprojekt: https://github.com/Frief84/LSTtraining/
 
-Soweit nicht ausdrücklich anders gekennzeichnet und soweit die hierfür erforderlichen Rechte bestehen, wird der von Frieder Knabe für LSTtraining veröffentlichte Quellcode unter der **GNU General Public License, Version 2 oder (nach Ihrer Wahl) einer späteren Version (GPL-2.0-or-later)** bereitgestellt.
+## 1. Zweck und Geltungsbereich
 
-LSTtraining ist freie Software. Sie dürfen das Programm unter den Bedingungen der GNU General Public License der Free Software Foundation, entweder Version 2 der Lizenz oder (nach Ihrer Wahl) einer späteren Version, weitergeben und/oder verändern.
+LSTtraining ist ein gemeinschaftsorientiertes Projekt zur Simulation der Leitstellenarbeit. Es soll insbesondere der privaten Nutzung, dem ehrenamtlichen Engagement, der nichtkommerziellen Aus- und Fortbildung sowie der gemeinschaftlichen Weiterentwicklung dienen.
 
-LSTtraining wird in der Hoffnung veröffentlicht, dass es nützlich sein wird, jedoch OHNE JEDE GEWÄHRLEISTUNG; auch ohne die stillschweigende Gewährleistung der MARKTREIFE oder der EIGNUNG FÜR EINEN BESTIMMTEN ZWECK. Einzelheiten finden Sie in der GNU General Public License.
+Das Originalprojekt im Sinne dieser Lizenz ist das Repository https://github.com/Frief84/LSTtraining einschließlich seiner veröffentlichten Fassungen und der daraus urheberrechtlich abgeleiteten Werke. Für die einzelnen Bestandteile gelten die folgenden Lizenzzuordnungen. Alle neu unter LST-NC-1.0 veröffentlichten eigenen, unabhängig lizenzierbaren Bestandteile des Originalprojekts und ihre Bearbeitungen sollen dauerhaft unter dieser Lizenz stehen.
 
-Bei Weitergabe und Veröffentlichung abgeleiteter Werke gelten die Bedingungen der GPL. Insbesondere sind bestehende Urheberrechtsvermerke zu erhalten und die einschlägigen Quellcodepflichten zu erfüllen. Beiträge zum Originalprojekt sind willkommen, werden von der GPL aber nicht als Rückgabe an dieses Repository vorgeschrieben.
+### 1.1 WordPress-Plugin: GPL-2.0-or-later
 
-**Komponenten und Inhalte Dritter:** Diese Lizenz ersetzt nicht die jeweiligen Lizenzen separat bereitgestellter Bibliotheken, Ressourcen, Kartendaten oder anderer Werke Dritter. Deren Urheberhinweise und Lizenzbestimmungen sind unabhängig zu beachten.
+Die WordPress-Anbindung von LSTtraining wird unter der GNU General Public License, Version 2 oder (nach Wahl des Empfängers) einer späteren Version veröffentlicht. Dieser Lizenzbereich umfasst insbesondere:
 
-## GNU General Public License, Version 2
+- die Plugin-Hauptdatei `lsttraining-plugin.php`;
+- die WordPress-spezifische Initialisierung, Aktivierung und Einbindung;
+- WordPress-Hooks, Shortcodes, Benutzer- und Berechtigungsintegration sowie Administrationsanbindung;
+- die WordPress-seitigen Adapter zur Kommunikation mit dem eigenständigen Simulationskern;
+- alle weiteren Bestandteile, die aufgrund ihrer Herkunft oder ihrer Eigenschaft als abgeleitete Werke den GPL-Bedingungen unterliegen.
 
-GNU GENERAL PUBLIC LICENSE
+Die GPL gilt für diesen Bereich unverändert. Insbesondere wird die kommerzielle Nutzung der GPL-lizenzierten Bestandteile durch diese Lizenzdatei nicht eingeschränkt.
+
+### 1.2 Eigenständige Simulationssoftware und eigene Inhalte: LST-NC-1.0
+
+Für neu unter LST-NC-1.0 veröffentlichte, rechtlich und technisch eigenständige Bestandteile, an denen die erforderlichen Rechte bestehen, gilt ausschließlich die LSTtraining Noncommercial License 1.0. Dieser Lizenzbereich ist für sämtliche eigenständig lizenzierbaren fachlichen und funktionalen Bestandteile von LSTtraining vorgesehen, insbesondere:
+
+- den eigenständigen Simulationskern und die Simulations-Engine;
+- die Einsatzgenerierung, Einsatzabläufe, Anrufer- und Kommunikationslogik;
+- die Simulation von Fahrzeugen, Status, Verfügbarkeit, Transport, Wetter, Zeit und Auslastung;
+- eigenständige Simulationsoberflächen, Editoren, Fachlogik und Simulations-APIs;
+- eigene Simulationsdaten, Einsatzvorlagen, Regelwerke, Datenmodelle, Datenbankstrukturen und Konfigurationen;
+- eigene Grafiken, Dokumentation, Import- und Verarbeitungsskripte sowie weitere eigenständige projektbezogene Werke.
+
+Die Zuordnung erfasst nur urheberrechtlich oder anderweitig schutzfähige eigene Werke und Rechte, die tatsächlich eingeräumt werden können. Sie begründet keine ausschließlichen Rechte an gemeinfreien Tatsachen, abstrakten Ideen, Methoden oder fremden Daten.
+
+### 1.3 Abgrenzung und Kennzeichnung
+
+Die Lizenzbereiche müssen technisch und rechtlich eigenständig sein. Als Zielstruktur sind ein GPL-lizenzierter WordPress-Adapter (z. B. `wordpress/`) und ein unabhängig ausführbarer Simulationskern (z. B. `core/`) mit klar definierter Schnittstelle vorgesehen. Die genannten Verzeichnisse sind eine Zielstruktur und keine Behauptung über den aktuellen Repository-Stand. Eigene Daten und Ressourcen können in separat gekennzeichneten Verzeichnissen bereitgestellt werden.
+
+Die tatsächliche Zuordnung erfolgt durch eindeutige Lizenzhinweise in Dateien oder durch eindeutig abgegrenzte Verzeichnis-Lizenzdateien. Für die LST-NC-1.0 kann die Kennzeichnung `SPDX-License-Identifier: LicenseRef-LST-NC-1.0` und für die WordPress-Anbindung `SPDX-License-Identifier: GPL-2.0-or-later` verwendet werden.
+
+Der derzeitige Quellcode in `includes/simulation/`, `includes/simulation-workspace.php`, `js/simulation-workspace.js` und den übrigen bisherigen Plugin-Dateien wird durch diese Beschreibung nicht automatisch umgewidmet. Insbesondere müssen vorhandene WordPress-Abhängigkeiten und bisherige GPL-Lizenzierungen vor einer neuen Zuordnung berücksichtigt werden. Bereits eingeräumte Rechte bleiben nach § 10 bestehen. Fremdlizenzen bleiben nach § 7 unberührt.
+
+Die §§ 2 bis 9 gelten ausschließlich für die wirksam unter LST-NC-1.0 lizenzierten Bestandteile. Diese Bestimmungen sind keine Ergänzung oder Einschränkung der GPL. Bei einem GPL-pflichtigen Gesamtwerk dürfen die LST-NC-1.0-Bedingungen nicht als zusätzliche Einschränkungen der GPL auferlegt werden.
+
+## 2. Einräumung nichtkommerzieller Nutzungsrechte (LST-NC-1.0)
+
+Der jeweilige Rechteinhaber räumt jedermann ein unentgeltliches, weltweites, nicht ausschließliches Nutzungsrecht an den ausdrücklich unter LST-NC-1.0 lizenzierten Bestandteilen ein, soweit die folgenden Bedingungen eingehalten werden.
+
+Gestattet sind insbesondere:
+
+- private Nutzung und Betrieb zu Hobby- und Freizeitzwecken;
+- nichtkommerzieller Betrieb eigener Simulationsinstanzen;
+- nichtkommerzielle Aus- und Fortbildung, Forschung und Lehre;
+- nichtkommerzielle Nutzung durch öffentliche Einrichtungen, Hilfsorganisationen, Feuerwehren, Rettungsdienste, Leitstellen, Vereine und gemeinnützige Organisationen;
+- Einsichtnahme, Vervielfältigung, Bearbeitung und Weiterentwicklung des Quellcodes;
+- unentgeltliche Weitergabe und Veröffentlichung unveränderter oder bearbeiteter Fassungen unter den Bedingungen dieser Lizenz.
+
+Die Rechtsform oder Gemeinnützigkeit einer Organisation allein macht eine Nutzung nichtkommerziell. Öffentliche oder institutionelle Finanzierung und reguläre Personalkosten schließen eine nichtkommerzielle Nutzung für sich genommen nicht aus. Maßgeblich ist der konkrete Nutzungszweck nach § 3.
+
+## 3. Ausschluss kommerzieller Nutzung durch Dritte
+
+Jede direkte oder indirekte kommerzielle Nutzung der unter LST-NC-1.0 lizenzierten Bestandteile und darauf beruhender urheberrechtlich relevanter Bearbeitungen durch Dritte bedarf der vorherigen ausdrücklichen schriftlichen Genehmigung durch Frieder Knabe, soweit er zur Erteilung dieser Genehmigung berechtigt ist, und gegebenenfalls der Zustimmung weiterer Rechteinhaber. Ohne eine solche Zustimmung ist sie nicht gestattet.
+
+Eine kommerzielle Nutzung liegt insbesondere vor, wenn die Nutzung auf Einnahmen, einen geschäftlichen Vorteil oder die Förderung einer entgeltlichen wirtschaftlichen Tätigkeit gerichtet ist. Eine Gewinnerzielungsabsicht ist hierfür nicht erforderlich.
+
+Dies umfasst insbesondere:
+
+- Verkauf, Vermietung, entgeltliche Lizenzierung oder kostenpflichtige Bereitstellung der Software;
+- Betrieb entgeltlicher Simulationsplattformen, auch über Abonnements, Mitgliedschaften, Zugangscodes oder Einmalzahlungen;
+- kostenpflichtige Zusatzfunktionen, Premium-Zugänge und In-App-Käufe;
+- werbe- oder kommerziell sponsoringfinanzierte Simulationsangebote;
+- entgeltliche Schulungen, Beratungen, Hosting-, Installations-, Wartungs- und Supportleistungen, soweit die lizenzierten Bestandteile hierfür genutzt werden;
+- Einbindung in kommerzielle Produkte, Dienstleistungen und Plattformen;
+- Nutzung als Bestandteil eines kostenlosen Angebots zur Förderung eines kommerziellen Geschäftsmodells;
+- entgeltliche Verwertung von Bearbeitungen, Weiterentwicklungen oder Forks, soweit diese lizenzierte Bestandteile enthalten oder urheberrechtlich von ihnen abgeleitet sind.
+
+Auch eine ausschließlich auf Kostendeckung gerichtete entgeltliche Bereitstellung der lizenzierten Bestandteile durch Dritte ist zustimmungspflichtig. Unentgeltliche Nutzung, die durch allgemeine öffentliche oder gemeinnützige Finanzierung ermöglicht wird, ist hingegen nicht allein deshalb kommerziell. Freiwillige Zuwendungen ohne Gegenleistung sind zulässig, sofern sie nicht Teil eines kommerziellen Geschäftsmodells sind.
+
+Gesetzlich erlaubte Nutzungen, für die keine Zustimmung des Rechteinhabers erforderlich ist, bleiben unberührt.
+
+## 4. Vorbehalt der eigenen kommerziellen Verwertung
+
+Frieder Knabe behält sich als Hauptautor und Rechteinhaber, soweit ihm die hierfür erforderlichen Rechte zustehen, ausdrücklich sämtliche kommerziellen Verwertungsrechte vor. Die in § 3 geregelten Einschränkungen betreffen die Rechte, die Dritten mit dieser Lizenz eingeräumt werden, nicht die Ausübung eigener Rechte durch deren Inhaber.
+
+Frieder Knabe ist insbesondere berechtigt,
+
+- LSTtraining selbst kostenlos oder entgeltlich zu betreiben;
+- Zugangsentgelte, Nutzungsgebühren und Abonnements einzuführen;
+- kostenpflichtige Funktionen, Zusatzleistungen und Dienstleistungen anzubieten;
+- freiwillige Spenden, Fördermittel und Sponsoring anzunehmen;
+- Dritten gesonderte schriftliche Genehmigungen zur kommerziellen Nutzung zu erteilen, ohne die Lizenzbedingungen für die allgemeine Nutzung und Weitergabe zu ändern.
+
+Einnahmen sollen insbesondere zur Deckung der laufenden Betriebs-, Server-, Hosting-, Infrastruktur-, Karten-, Wartungs- und Entwicklungskosten beitragen. Dies stellt keine ausschließliche Zweckbindung der Einnahmen und keine Beschränkung auf reine Kostendeckung dar.
+
+Eine Verpflichtung, LSTtraining oder einzelne Dienste dauerhaft kostenfrei bereitzustellen, besteht nicht. Rechte Dritter und bestehende Lizenzpflichten bleiben unberührt.
+
+## 5. Bearbeitung, Weitergabe und Urheberhinweise
+
+Bei der Vervielfältigung, Bearbeitung oder Weitergabe unter LST-NC-1.0 gelten folgende Bedingungen:
+
+- Bestehende Urheberrechts-, Autoren- und Lizenzhinweise sind vollständig zu erhalten.
+- Eine Kopie dieser Lizenz und die einschlägigen Lizenzkennzeichnungen sind mitzugeben.
+- Änderungen sind als solche zu kennzeichnen, einschließlich des Datums der Änderung.
+- Bearbeitungen, Weiterentwicklungen und Forks dürfen, soweit sie urheberrechtlich von LST-NC-1.0-lizenzierten Bestandteilen abgeleitet sind, ausschließlich unter der unveränderten LSTtraining Noncommercial License 1.0 (LST-NC-1.0) weitergegeben oder veröffentlicht werden. Der vollständige entsprechende Quellcode der weitergegebenen oder veröffentlichten Fassung ist den Empfängern unter derselben Lizenz zugänglich zu machen.
+- Eine Umlizenzierung, Unterlizenzierung unter abweichenden Bedingungen oder Änderung dieser Lizenz durch Lizenznehmer ist nicht gestattet. Eine gesonderte Genehmigung zur kommerziellen Nutzung hebt diese Pflicht nicht auf, soweit nicht zwingendes Recht entgegensteht.
+- Bei jeder Weitergabe und Veröffentlichung ist Frieder Knabe als Hauptautor des Originalprojekts zu nennen und ein deutlich erkennbarer Verweis auf https://github.com/Frief84/LSTtraining aufzunehmen.
+- Eine veränderte Fassung darf nicht irreführend als offizielle Version oder als vom Hauptautor unterstütztes Angebot ausgegeben werden.
+
+Auch nicht öffentlich weitergegebene Bearbeitungen dürfen nur im Rahmen der eingeräumten nichtkommerziellen Nutzungsrechte verwendet werden. Beiträge zur Weiterentwicklung des Originalprojekts sind willkommen. Eine Verpflichtung, Änderungen an das ursprüngliche Repository zurückzugeben, besteht nicht.
+
+## 6. Beiträge Dritter
+
+Mitwirkende behalten die Urheberrechte an ihren eigenen Beiträgen. Beiträge zu LST-NC-1.0-lizenzierten Bestandteilen werden nur unter der unveränderten LST-NC-1.0 angenommen. Beiträge zu GPL-lizenzierten Bestandteilen unterliegen weiterhin den dafür geltenden GPL-Bedingungen. Die Zustimmung zur jeweiligen Lizenz muss vor Aufnahme des Beitrags vorliegen.
+
+Die Einreichung eines Beitrags allein überträgt weder das Urheberrecht noch ausschließliche oder zusätzliche kommerzielle Nutzungsrechte auf Frieder Knabe. Soweit für den eigenen kommerziellen Betrieb weitergehende Rechte an Beiträgen erforderlich sind, sind diese gesondert mit dem jeweiligen Rechteinhaber zu vereinbaren.
+
+## 7. Komponenten, Daten und Inhalte Dritter
+
+Diese Lizenz ersetzt keine Lizenzbedingungen für eigenständig lizenzierte Komponenten, Bibliotheken, Karten, Geodaten, Grafiken, Fahrzeugdarstellungen oder sonstige Inhalte Dritter. Deren Urheberrechts- und Quellenhinweise sowie Lizenzbedingungen sind unabhängig zu beachten.
+
+Insbesondere bleiben die Lizenzbedingungen von WordPress, OpenLayers, OpenStreetMap und gegebenenfalls weiteren eingebundenen Diensten, Datenquellen und Bibliotheken unberührt. Für diese Bestandteile werden durch LST-NC-1.0 keine zusätzlichen Rechte eingeräumt und keine Rechte aus deren eigenen Lizenzen eingeschränkt.
+
+## 8. Gewährleistung und Haftung
+
+Die Software wird im vorhandenen Entwicklungszustand bereitgestellt. Soweit gesetzlich zulässig, wird keine Gewähr für Fehlerfreiheit, Verfügbarkeit, Vollständigkeit oder Eignung für einen bestimmten Zweck übernommen.
+
+LSTtraining ist ein Simulations- und Trainingssystem. Es ist nicht für die reale Alarmierung, Disposition oder Steuerung von Einsatzkräften oder als Ersatz für zertifizierte Einsatzleitsysteme bestimmt.
+
+Die Haftung richtet sich nach den gesetzlichen Vorschriften. Soweit gesetzlich zulässig, ist die Haftung für einfach fahrlässig verursachte Schäden ausgeschlossen; dies gilt nicht bei Verletzung wesentlicher Vertragspflichten. In diesem Fall ist die Haftung bei einfacher Fahrlässigkeit auf den vorhersehbaren, vertragstypischen Schaden begrenzt, soweit gesetzlich zulässig.
+
+Unberührt bleiben insbesondere die Haftung bei Vorsatz und grober Fahrlässigkeit, bei Verletzung von Leben, Körper oder Gesundheit, bei ausdrücklich übernommenen Garantien sowie jede sonstige zwingende gesetzliche Haftung.
+
+## 9. Beendigung und gesetzliche Rechte
+
+Bei einem Verstoß gegen die Bedingungen der LST-NC-1.0 enden die aufgrund dieser Lizenz eingeräumten Rechte des betreffenden Lizenznehmers automatisch, soweit gesetzlich zulässig. Rechte anderer Lizenznehmer, die die Lizenzbedingungen einhalten, bleiben unberührt. Eine erneute Einräumung kann durch den jeweiligen Rechteinhaber erfolgen.
+
+Zwingende gesetzliche Rechte und Schranken des Urheberrechts werden durch diese Lizenz nicht eingeschränkt.
+
+## 10. Bereits erteilte Lizenzen und Übergang
+
+Bereits wirksam unter GPL-2.0-or-later oder anderen Lizenzen eingeräumte Nutzungsrechte bleiben unverändert bestehen. Diese Datei bewirkt keine rückwirkende Änderung oder Einschränkung solcher Rechte, auch nicht hinsichtlich kommerzieller Nutzung.
+
+Eine zukünftige Lizenzierung eigenständiger Bestandteile unter LST-NC-1.0 setzt voraus, dass die erforderlichen Rechte vorliegen, keine entgegenstehenden Lizenzpflichten bestehen und die betroffenen Bestandteile ausdrücklich entsprechend gekennzeichnet werden. Die bisherige GPL-Kennzeichnung wird nicht pauschal durch LST-NC-1.0 ersetzt.
+
+## 11. Kontakt und kommerzielle Lizenzanfragen
+
+Anfragen zur kommerziellen Nutzung, zur Erteilung gesonderter Lizenzen und zu Kooperationen können an Frieder Knabe über das Originalprojekt gerichtet werden:
+
+https://github.com/Frief84/LSTtraining/
+
+Eine gesonderte kommerzielle Genehmigung gilt nur im ausdrücklich vereinbarten Umfang und gestattet für sich genommen keine Umlizenzierung veröffentlichter Weiterentwicklungen.
+
+---
+
+## Anhang: GNU General Public License, Version 2
+
+Für die unter GPL-2.0-or-later lizenzierten Bestandteile gelten die Bedingungen der GNU General Public License, Version 2 oder nach Wahl des Empfängers einer späteren Version. Der nachstehende englische Lizenztext ist für die GPL-lizenzierten Bestandteile maßgeblich.
+
+```text
+                    GNU GENERAL PUBLIC LICENSE
                        Version 2, June 1991
 
  Copyright (C) 1989, 1991 Free Software Foundation, Inc.,
- 51 Franklin Street, Fifth Floor, Boston, MA 02110-1301 USA
+ <https://fsf.org/>
  Everyone is permitted to copy and distribute verbatim copies
  of this license document, but changing it is not allowed.
 
@@ -323,8 +467,7 @@ the "copyright" line and a pointer to where the full notice is found.
     GNU General Public License for more details.
 
     You should have received a copy of the GNU General Public License along
-    with this program; if not, write to the Free Software Foundation, Inc.,
-    51 Franklin Street, Fifth Floor, Boston, MA 02110-1301 USA.
+    with this program; if not, see <https://www.gnu.org/licenses/>.
 
 Also add information on how to contact you by electronic and paper mail.
 
@@ -348,11 +491,13 @@ necessary.  Here is a sample; alter the names:
   Yoyodyne, Inc., hereby disclaims all copyright interest in the program
   `Gnomovision' (which makes passes at compilers) written by James Hacker.
 
-  <signature of Ty Coon>, 1 April 1989
-  Ty Coon, President of Vice
+  <signature of Moe Ghoul>, 1 April 1989
+  Moe Ghoul, President of Vice
 
 This General Public License does not permit incorporating your program into
 proprietary programs.  If your program is a subroutine library, you may
 consider it more useful to permit linking proprietary applications with the
 library.  If this is what you want to do, use the GNU Lesser General
 Public License instead of this License.
+
+```
